@@ -46,6 +46,54 @@ export const guideCategoryLabels: Record<GuideCategory, string> = {
 
 export const articles: Guide[] = [
   {
+    slug: "mint-spearmint-peppermint-label-terms",
+    number: "18",
+    title: "סנוס מנטה: מה ההבדל בין Mint, Spearmint ו־Peppermint בתווית?",
+    excerpt: "פירוש שמות מנטה באנגלית על תוויות שקיקי ניקוטין: מה אפשר ללמוד מהשם ומה צריך לבדוק בנפרד? מידע לבני 18 ומעלה.",
+    primaryKeyword: "סנוס מנטה",
+    category: "flavors-brands",
+    readingTime: 4,
+    readTime: "4 דקות",
+    publishedAt: "2026-12-15",
+    published: "2026-12-15",
+    modified: "2026-12-15",
+    updated: "15.12.2026",
+    informationalOnly: true,
+    takeaways: ["Mint הוא שם כללי למנטה; Spearmint ו־Peppermint הם שמות נפרדים.", "שם הטעם אינו רשימת רכיבים או מדד לכמות הניקוטין.", "המידע לבני 18 ומעלה; ניקוטין ממכר."],
+    sections: [
+      { id: "names", title: "Mint, Spearmint ו־Peppermint: פירוש השמות", paragraphs: [
+        "בחיפוש אחר סנוס מנטה או שקיקי ניקוטין בטעם מנטה אפשר למצוא שמות באנגלית. Mint הוא שם כללי למנטה; Spearmint הוא נענע ו־Peppermint הוא מנטה חריפה. אלה מילים שונות, ולכן כדאי לשמור את השם המלא כפי שהוא מופיע על האריזה ולא לתרגם את כולן לאותו שם בעת השוואת גרסאות.",
+        "סנוס מסורתי מכיל טבק, ואילו שקיקי ניקוטין הם קטגוריה נפרדת. המילה מנטה מתארת שם טעם ואינה קובעת לאיזו קטגוריה המוצר שייך. בדקו את סוג המוצר ואת פרטי היצרן על האריזה המסוימת."
+      ] },
+      { id: "label", title: "מה שם הטעם אינו מספר?", paragraphs: [
+        "שם טעם אינו רשימת רכיבים ואינו מוכיח שקיים במוצר צמח מסוים. רשימת הרכיבים והאזהרות מופיעות בנפרד; אם הכיתוב חסר או אינו ברור, פנו ליצרן או ליבואן הרשום. צבע אריזה או תמונה אינם תחליף לתווית.",
+        "גם כמות הניקוטין אינה נגזרת משם הטעם. בדקו את המספר ואת היחידה: מ״ג לשקיק ומ״ג לגרם הם נתונים שונים. אין להמיר ביניהם בלי משקל שקיק ויחידות מאומתים. אין במדריך נתונים או המלצות לגבי מוצר מסוים."
+      ] },
+      { id: "compare", title: "איך לתעד הבדלים בין גרסאות?", paragraphs: [
+        "כדי לברר אי־התאמה בין תיאור באתר לאריזה, רשמו את שם המותג, שם הגרסה המלא, היחידה והנוסח המדויק בכל מקור. ציינו את תאריך הבדיקה ופרטי האצווה אם הם זמינים. כך אפשר לשאול את היצרן או המוכר על גרסה מסוימת בלי להניח ששמות דומים מצביעים על מוצר זהה.",
+        "קטגוריית המנטה המקושרת היא קטלוג של אתר זה, שיש לו עניין מסחרי. היא אינה רשימה מלאה של השוק ואינה מאמתת את הרכיבים של כל אריזה; התווית והבהרת היצרן הן המקור לפרטי המוצר."
+      ] },
+      { id: "warnings", title: "אזהרות ומגבלות", paragraphs: [
+        "המידע מיועד לבני 18 ומעלה ואינו מעודד התחלת שימוש. ניקוטין ממכר ואינו מיועד למי שאינו משתמש בו. אין כאן הוראות שימוש, המלצת מינון או טענת בטיחות.",
+        "הרחיקו מוצרי ניקוטין מילדים ומבעלי חיים. במקרה של חשיפה או בליעה פנו מיד למרכז הרעלות או לשירותי חירום לפי הנסיבות. מקור CDC עוסק בשקיקי ניקוטין באופן כללי ואינו מאמת שמות או רכיבים של מוצר מסוים. נבדק ב־15.12.2026."
+      ] },
+    ],
+    faq: [
+      { question: "האם Mint ו־Peppermint הם אותו שם?", answer: "Mint הוא שם כללי למנטה; Peppermint הוא שם מסוים. יש לקרוא את שם הגרסה המלא." },
+      { question: "האם שם הטעם מעיד על רכיבי המוצר?", answer: "לא בהכרח. בדקו את רשימת הרכיבים על האריזה ובררו מידע חסר מול היצרן." },
+      { question: "האם שם הטעם מציין כמות ניקוטין?", answer: "לא. יש לבדוק את סימון הניקוטין ואת היחידה בנפרד." },
+    ],
+    sources: ["https://dictionary.cambridge.org/dictionary/english/spearmint", "https://dictionary.cambridge.org/dictionary/english/peppermint", "https://www.cdc.gov/tobacco/nicotine-pouches/index.html"],
+    relatedGuideSlugs: ["berry-flavor-label-terms", "nicotine-pouch-brand-manufacturer-importer"],
+    relatedLinks: [
+      { label: "קטגוריית מנטה", href: "/flavors/mint" },
+      { label: "קטלוג NOIS", href: "/brands/nois" },
+      { label: "מה זה סנוס?", href: "/snus" },
+      { label: "סימון ניקוטין ויחידות", href: "/blog/strength-guide" },
+      { label: "מידע ואזהרות על ניקוטין", href: "/nicotine-information" },
+    ],
+  },
+  {
     slug: "nicotine-pouch-brand-manufacturer-importer",
     number: "17",
     title: "מותגי שקיקי ניקוטין: מה ההבדל בין מותג, יצרן ויבואן?",
@@ -237,15 +285,15 @@ export const articles: Guide[] = [
     slug: "berry-flavor-label-terms",
     number: "13",
     title: "פטל כחול ופירות יער: איך קוראים שם טעם משולב?",
-    excerpt: "מה פירוש Blue Raspberry בעברית, ואיך מפרידים בין שם טעם משולב, רכיבים וסימון ניקוטין? מידע לבני 18 ומעלה.",
+    excerpt: "מה פירוש Blue Raspberry בעברית ומה ההבדל מ־Blueberry ו־Blackberry? פירוש שמות טעם ובדיקת תווית לבני 18 ומעלה.",
     primaryKeyword: "blue raspberry בעברית",
     category: "flavors-brands",
     readingTime: 4,
     readTime: "4 דקות",
     publishedAt: "2026-12-08",
     published: "2026-12-08",
-    modified: "2026-12-08",
-    updated: "08.12.2026",
+    modified: "2026-12-15",
+    updated: "15.12.2026",
     informationalOnly: true,
     takeaways: ["Blue Raspberry הוא פטל כחול; שם הטעם אינו רשימת רכיבים.", "בשם משולב יש לקרוא את כל המילים ולא להסתמך על צבע האריזה.", "סימון הניקוטין והיחידה נבדקים בנפרד משם הטעם."],
     sections: [
@@ -278,6 +326,7 @@ export const articles: Guide[] = [
       { label: "קריאת תווית של שקיק ניקוטין", href: "/blog/how-to-read-nicotine-pouch-label" },
       { label: "קטגוריית שקיקי ניקוטין בטעמי פירות", href: "/flavors/fruity" },
       { label: "קטגוריית מנטה", href: "/flavors/mint" },
+      { label: "פירוש שמות מנטה באנגלית", href: "/blog/mint-spearmint-peppermint-label-terms" },
       { label: "מידע ואזהרות על ניקוטין", href: "/nicotine-information" },
     ],
   },
