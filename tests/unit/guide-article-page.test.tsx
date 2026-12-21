@@ -15,7 +15,13 @@ describe("NIC GUIDE article pages", () => {
     expect(screen.getByRole("heading", { name: "סיכום קצר" })).toBeVisible();
     expect(screen.queryByRole("heading", { name: "מוצרים להמשך השוואה" })).not.toBeInTheDocument();
     expect(container.querySelector('img[src^="/products/"]')).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "לכל המוצרים" })).toHaveAttribute("href", "/shop");
-    expect(screen.getByText("המדריך הבא")).toBeVisible();
+    if (guide.informationalOnly) {
+      expect(screen.getByRole("navigation", { name: "קישורים למידע נוסף" })).toBeVisible();
+      expect(screen.queryByRole("link", { name: "לכל המוצרים" })).not.toBeInTheDocument();
+      expect(screen.queryByRole("navigation", { name: "המדריך הבא" })).not.toBeInTheDocument();
+    } else {
+      expect(screen.getByRole("link", { name: "לכל המוצרים" })).toHaveAttribute("href", "/shop");
+      expect(screen.getByRole("navigation", { name: "המדריך הבא" })).toBeVisible();
+    }
   });
 });

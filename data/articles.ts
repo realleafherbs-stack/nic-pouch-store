@@ -46,6 +46,101 @@ export const guideCategoryLabels: Record<GuideCategory, string> = {
 
 export const articles: Guide[] = [
   {
+    slug: "nicotine-pouch-storage-during-travel",
+    number: "22",
+    title: "אחסון שקיקי ניקוטין בנסיעה: מה לבדוק מראש?",
+    excerpt: "אחסון שקיקי ניקוטין בנסיעה: כיצד לבדוק הוראות יצרן, נגישות לילדים ופרטי אריזה כשנמצאים מחוץ לבית. מידע לבני 18 ומעלה.",
+    primaryKeyword: "אחסון שקיקי ניקוטין בנסיעה",
+    category: "use-storage",
+    readingTime: 4,
+    readTime: "4 דקות",
+    publishedAt: "2026-12-21",
+    published: "2026-12-21",
+    modified: "2026-12-21",
+    updated: "21.12.2026",
+    informationalOnly: true,
+    takeaways: ["בדקו הוראות אחסון על האריזה המסוימת לפני היציאה.", "הרחיקו מוצרי ניקוטין מילדים ומבעלי חיים גם בזמן נסיעה.", "כאשר תנאי האחסון או מצב האריזה אינם ברורים, בררו מול היצרן או המוכר."],
+    sections: [
+      { id: "before-travel", title: "אחסון שקיקי ניקוטין בנסיעה: בדיקה לפני היציאה", paragraphs: [
+        "נסיעה משנה את מקום האחסון ואת מי שעלול להגיע לתיק או לרכב. לפני היציאה קראו את הוראות היצרן על האריזה המסוימת, כולל תנאים המצוינים לפני פתיחה ואחריה. אם לא ברור האם התנאים המתוכננים מתאימים, פנו ליצרן; אין לקבוע טמפרטורה או משך אחסון אחידים לכל מוצר.",
+        "השאירו את פרטי הזיהוי והאזהרות נגישים לקריאה. אם הוראה חסרה או אינה מובנת, רשמו את שם המוצר והפרטים הקריאים ובקשו הבהרה לנתונים אלה. אין להניח שהנחיה לאריזה אחרת חלה גם כאן."
+      ] },
+      { id: "access", title: "מי יכול להגיע לתיק או לרכב?", paragraphs: [
+        "הרחיקו שקיקים ואריזות מילדים ומבעלי חיים, גם מחוץ לבית וגם לאחר פתיחה. חשבו על נקודות מעבר כמו תיק משותף, מקום לינה או רכב שבו אנשים אחרים עשויים להגיע לחפצים. אריזה סגורה אינה תחליף להרחקה מהישג ידם.",
+        "אם אירעה חשיפה או בליעה, פנו מיד למרכז הרעלות או לשירותי חירום לפי הנסיבות. שמרו את פרטי האריזה כדי שתוכלו למסור אותם לגורם המקצועי."
+      ] },
+      { id: "conditions", title: "מה עושים כשלא יודעים מה היו תנאי האחסון?", paragraphs: [
+        "אם המוצר נשאר במקום שתנאיו אינם ידועים, רשמו מה ידוע על המקום ועל משך השהייה בלי להעריך מספרים שאינכם יודעים. השוו רק להוראות המופיעות על האריזה ופנו ליצרן או למוכר עם השאלה הספציפית. אין להסיק ממראה חיצוני לבדו שהמוצר תקין.",
+        "אם האריזה ניזוקה או שהסימון אינו קריא, תעדו את הבעיה ובקשו בירור. תאריך, צילום או אריזה שנראית שלמה אינם מוכיחים לבדם מה היו תנאי האחסון או את מצב התכולה."
+      ] },
+      { id: "limits", title: "מה המדריך אינו קובע?", paragraphs: [
+        "המידע מיועד לבני 18 ומעלה ואינו מעודד התחלת שימוש. ניקוטין ממכר ואינו מיועד למי שאינו משתמש בו. זהו מידע כללי ולא אישור לשימוש במוצר מסוים או ייעוץ רפואי.",
+        "ל־NIC POUCH עניין מסחרי בקטלוג שקיקי ניקוטין. הוראות מוצר ותנאי נסיעה משתנים; בדקו אותם מול הגורמים הרלוונטיים. המקורות המצורפים עוסקים בניקוטין ובהרחקת שקיקים מילדים ומבעלי חיים. המידע הכללי נבדק ב־21.12.2026."
+      ] },
+    ],
+    faq: [
+      { question: "האם יש טמפרטורת אחסון אחת לכל השקיקים?", answer: "אין לקבוע כלל אחיד ללא הוראות למוצר המסוים. קראו את האריזה או פנו ליצרן." },
+      { question: "האם אריזה סגורה מספיקה ליד ילדים?", answer: "לא. יש להרחיק מוצרי ניקוטין מילדים ומבעלי חיים גם כשהאריזה סגורה." },
+      { question: "איך מבררים אם תנאי הנסיעה התאימו להוראות?", answer: "מתעדים מה ידוע על התנאים וקוראים את הוראות המוצר; אם יש ספק פונים ליצרן או למוכר." },
+    ],
+    sources: ["https://www.cdc.gov/tobacco/nicotine-pouches/index.html", "https://www.fda.gov/consumers/consumer-updates/properly-store-nicotine-pouches-prevent-accidental-exposure-children-and-pets"],
+    relatedGuideSlugs: ["nicotine-pouch-expiry-label-storage", "nicotine-pouch-packaging-damage-check"],
+    relatedLinks: [
+      { label: "תאריך והוראות אחסון על האריזה", href: "/blog/nicotine-pouch-expiry-label-storage" },
+      { label: "תיעוד אריזה פגומה", href: "/blog/nicotine-pouch-packaging-damage-check" },
+      { label: "קטלוג NOIS", href: "/brands/nois" },
+      { label: "קטלוג HQD", href: "/brands/hqd" },
+      { label: "מידע ואזהרות על ניקוטין", href: "/nicotine-information" },
+    ],
+  },
+  {
+    slug: "nicotine-pouch-packaging-damage-check",
+    number: "21",
+    title: "אריזת שקיקי ניקוטין פגומה: אילו פרטים לתעד?",
+    excerpt: "אריזת שקיקי ניקוטין הגיעה פגומה או שהסימון אינו קריא? מדריך לתיעוד ולבירור מול המוכר והיצרן. מידע לבני 18 ומעלה.",
+    primaryKeyword: "שקיקי ניקוטין אריזה פגומה",
+    category: "use-storage",
+    readingTime: 4,
+    readTime: "4 דקות",
+    publishedAt: "2026-12-20",
+    published: "2026-12-20",
+    modified: "2026-12-20",
+    updated: "20.12.2026",
+    informationalOnly: true,
+    takeaways: ["אריזה חיצונית פגומה אינה מאפשרת לבדה לקבוע מה מצב התכולה.", "תיעוד הפגם ופרטי הזיהוי יכול לסייע בבירור מול המוכר או היצרן.", "המידע לבני 18 ומעלה; ניקוטין ממכר."],
+    sections: [
+      { id: "damage", title: "אריזת שקיקי ניקוטין פגומה: מה ניתן לדעת?", paragraphs: [
+        "פגיעה בקרטון החיצוני, קופסה סדוקה או סימון שאינו קריא הן מצבים שונים. תיאור הפגם אינו מוכיח מתי נגרם או מה מצב התכולה. גם אריזה שנראית שלמה אינה מוכיחה כשלעצמה שהמוצר מקורי או שתנאי האחסון נשמרו.",
+        "אם יש ספק לגבי מצב האריזה או תוכנה, אין להסתמך על מראה בלבד. פנו למוכר או ליצרן לבירור הנוגע למוצר המסוים וקראו את האזהרות וההנחיות שניתן לזהות על האריזה. אין במדריך זה אישור להשתמש במוצר פגום."
+      ] },
+      { id: "record", title: "אילו פרטים כדאי לתעד לפני הפנייה?", paragraphs: [
+        "תארו מה התקבל ומה נראה פגום, וציינו אם הפגם נמצא באריזה החיצונית, בקופסה או בסימון. רשמו את השם המלא של המוצר ואת פרטי האצווה או התאריך רק אם הם קריאים. צילום ברור של הפגם ושל הסימון הקיים עשוי לסייע לבירור, אך צילום לבדו אינו מאמת מקוריות.",
+        "שמרו את מספר ההזמנה ואת מועד קבלת המשלוח לצורך הפנייה למוכר. אם פרט חסר או אינו קריא, ציינו זאת במקום להשלים אותו מתמונה של מוצר אחר. אין צורך למסור סיסמה או פרטי תשלום כדי לתאר פגם."
+      ] },
+      { id: "contact", title: "איך מבררים מידע חסר או סותר?", paragraphs: [
+        "פנו למוכר עם תיאור הפגם ושאלו כיצד יטופל המקרה לפי תנאי ההזמנה. לבירור סימון או אצווה אפשר לפנות גם ליצרן ולמסור את פרטי הגרסה שזוהו. בקשו תשובה המתייחסת לאריזה המסוימת, ולא רק לסדרה באופן כללי.",
+        "שם המותג או הטעם אינו קובע את הרכיבים או את כמות הניקוטין. אם נתון ניקוטין אינו קריא, אין להסיק אותו מהשם או מאריזה דומה; מספר ויחידה צריכים להופיע יחד. מ״ג לשקיק ומ״ג לגרם הם נתונים שונים."
+      ] },
+      { id: "limits", title: "אזהרות ומגבלות", paragraphs: [
+        "המידע מיועד לבני 18 ומעלה ואינו מעודד התחלת שימוש. ניקוטין ממכר ואינו מיועד למי שאינו משתמש בו. הרחיקו מוצרי ניקוטין מילדים ומבעלי חיים; במקרה של חשיפה או בליעה פנו מיד למרכז הרעלות או לשירותי חירום לפי הנסיבות.",
+        "ל־NIC POUCH עניין מסחרי בקטלוג שקיקי ניקוטין. המדריך עוסק בתיעוד ובבירור, ואינו קובע מקוריות, מצב מוצר או זכאות להחזר. התנאים הרלוונטיים הם אלה החלים על ההזמנה המסוימת. המידע הכללי נבדק ב־20.12.2026."
+      ] },
+    ],
+    faq: [
+      { question: "האם פגם באריזה החיצונית מוכיח שהתכולה נפגעה?", answer: "לא ניתן לקבוע זאת ממראה האריזה בלבד. יש לתעד את הפגם ולברר מול המוכר או היצרן." },
+      { question: "מה עושים כשפרטי התווית אינם קריאים?", answer: "מציינים אילו פרטים חסרים ומבקשים בירור לגרסה המסוימת, בלי להניח נתונים מאריזה אחרת." },
+      { question: "האם צילום מאמת מקוריות?", answer: "לא. צילום יכול לסייע בתיעוד, אך אינו מאמת מקוריות או מצב תכולה." },
+    ],
+    sources: ["https://www.cdc.gov/tobacco/nicotine-pouches/index.html", "https://www.fda.gov/consumers/consumer-updates/properly-store-nicotine-pouches-prevent-accidental-exposure-children-and-pets"],
+    relatedGuideSlugs: ["nicotine-pouch-order-discrepancy-check", "snus-delivery-tracking-status"],
+    relatedLinks: [
+      { label: "תנאי משלוח", href: "/shipping" },
+      { label: "קטלוג NOIS", href: "/brands/nois" },
+      { label: "קטלוג HQD", href: "/brands/hqd" },
+      { label: "מידע ואזהרות על ניקוטין", href: "/nicotine-information" },
+    ],
+  },
+  {
     slug: "snus-tobacco-vs-dip-terminology",
     number: "20",
     title: "סנוס טבק ו־Dip: מה משמעות השמות?",
@@ -131,7 +226,7 @@ export const articles: Guide[] = [
       { question: "האם המעקב מעיד על מצב המוצר?", answer: "לא. הסטטוס מתאר דיווח במערכת ואינו מאמת את מצב התכולה או את תנאי האחסון." },
     ],
     sources: ["https://www.cdc.gov/tobacco/nicotine-pouches/index.html"],
-    relatedGuideSlugs: ["nicotine-pouch-order-discrepancy-check", "nicotine-pouch-expiry-label-storage"],
+    relatedGuideSlugs: ["nicotine-pouch-order-discrepancy-check", "nicotine-pouch-packaging-damage-check", "nicotine-pouch-expiry-label-storage"],
     relatedLinks: [
       { label: "תנאי משלוח", href: "/shipping" },
       { label: "קטלוג NOIS", href: "/brands/nois" },
@@ -428,15 +523,15 @@ export const articles: Guide[] = [
     slug: "nicotine-pouch-order-discrepancy-check",
     number: "12",
     title: "קניית שקיקי ניקוטין: מה לבדוק כשפרטי ההזמנה אינם תואמים?",
-    excerpt: "איך מתעדים הבדלים בין דף מוצר, אישור הזמנה ואריזה, ומה לברר מול המוכר והיצרן? מידע לבני 18 ומעלה.",
+    excerpt: "קניית שקיקי ניקוטין: איך מתעדים אי־התאמה בין דף מוצר, אישור הזמנה ואריזה ומה מבררים מול המוכר? מידע לבני 18 ומעלה.",
     primaryKeyword: "קניית שקיקי ניקוטין",
     category: "beginner",
     readingTime: 5,
     readTime: "5 דקות",
     publishedAt: "2026-12-07",
     published: "2026-12-07",
-    modified: "2026-12-16",
-    updated: "16.12.2026",
+    modified: "2026-12-20",
+    updated: "20.12.2026",
     informationalOnly: true,
     takeaways: ["השוו את אותה גרסה באישור ההזמנה, בדף המוצר ובאריזה.", "תעדו מה חסר או שונה, כולל יחידות ותאריך הבדיקה, ובקשו הבהרה.", "הבדל בתמונה או בסימון אינו מוכיח לבדו זיוף או מקוריות."],
     sections: [
@@ -465,6 +560,7 @@ export const articles: Guide[] = [
     sources: ["https://www.cdc.gov/tobacco/nicotine-pouches/index.html", "https://www.fda.gov/consumers/consumer-updates/properly-store-nicotine-pouches-prevent-accidental-exposure-children-and-pets"],
     relatedGuideSlugs: ["nicotine-label-missing-units"],
     relatedLinks: [
+      { label: "אריזת שקיקי ניקוטין פגומה: תיעוד ובירור", href: "/blog/nicotine-pouch-packaging-damage-check" },
       { label: "בירור סטטוס משלוח", href: "/blog/snus-delivery-tracking-status" },
       { label: "מדריך חנות ובדיקת תווית בישראל", href: "/blog/buy-snus-online-israel-guide" },
       { label: "בדיקת מקוריות ואריזה", href: "/authenticity" },
@@ -723,8 +819,8 @@ export const articles: Guide[] = [
     readTime: "4 דקות",
     publishedAt: "2026-11-29",
     published: "2026-11-29",
-    modified: "2026-11-29",
-    updated: "29.11.2026",
+    modified: "2026-12-21",
+    updated: "21.12.2026",
     informationalOnly: true,
     takeaways: [
       "יש לקרוא את הוראות האחסון והתאריך על האריזה המסוימת.",
@@ -738,7 +834,7 @@ export const articles: Guide[] = [
       ] },
       { id: "instructions", title: "הוראות אחסון: מה לבדוק", paragraphs: [
         "קראו את הוראות היצרן על האריזה המסוימת, כולל תנאים שמצוינים לפני פתיחה ואחריה. אין להניח שכל המוצרים דורשים אותה טמפרטורה או אותו משך אחסון. בהיעדר הוראה ברורה פנו ליצרן במקום להמציא כלל אחיד.",
-        "בדקו אם האריזה שלמה ואם הסימון קריא. מראה, ריח או צבע אינם מאפשרים לאמת לבדם תקינות או מקוריות. במקרה של אריזה פגומה או מידע סותר, פנו ליצרן או למוכר לבירור ואל תסתמכו על השערה."
+        "בדקו אם האריזה שלמה ואם הסימון קריא. מראה, ריח או צבע אינם מאפשרים לאמת לבדם תקינות או מקוריות. באחסון שקיקי ניקוטין בנסיעה יש לבדוק את הוראות האריזה המסוימת ואת נגישותה לילדים גם מחוץ לבית. במקרה של אריזה פגומה או מידע סותר, פנו ליצרן או למוכר לבירור ואל תסתמכו על השערה."
       ] },
       { id: "children", title: "הרחקה מילדים ומבעלי חיים", paragraphs: [
         "ניקוטין ממכר. הרחיקו שקיקים ואריזות מילדים ומבעלי חיים, גם לאחר פתיחה וגם לאחר שימוש. אחסון בהתאם להוראות היצרן אינו מבטל את הצורך להרחיקם מהישג ידם.",
@@ -756,6 +852,7 @@ export const articles: Guide[] = [
     sources: ["https://www.cdc.gov/tobacco/nicotine-pouches/index.html", "https://www.fda.gov/consumers/consumer-updates/properly-store-nicotine-pouches-prevent-accidental-exposure-children-and-pets"],
     relatedGuideSlugs: [],
     relatedLinks: [
+      { label: "אחסון שקיקי ניקוטין בנסיעה", href: "/blog/nicotine-pouch-storage-during-travel" },
       { label: "מדריך אחסון שקיקי ניקוטין", href: "/blog/safe-nicotine-pouch-storage" },
       { label: "קריאת תווית שקיק ניקוטין", href: "/blog/how-to-read-nicotine-pouch-label" },
       { label: "מידע ואזהרות על ניקוטין", href: "/nicotine-information" },

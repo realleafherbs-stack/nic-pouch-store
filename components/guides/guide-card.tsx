@@ -20,7 +20,7 @@ export function GuideCard({
       <Link className="guide-card-link" href={`/blog/${guide.slug}`}>
         {variant !== "compact" && (
           <div className="guide-card-media">
-            <GuideVisual category={guide.category} guideSlug={guide.slug} showLabel={false} />
+            <GuideVisual category={guide.category} guideSlug={guide.slug} showLabel={false} lazy />
             <b className="guide-card-number" aria-hidden="true">{guide.number}</b>
           </div>
         )}
