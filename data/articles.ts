@@ -46,6 +46,55 @@ export const guideCategoryLabels: Record<GuideCategory, string> = {
 
 export const articles: Guide[] = [
   {
+    slug: "snus-tobacco-ingredients-nicotine-source",
+    number: "23",
+    title: "סנוס טבק: מה תווית הרכיבים אומרת על מקור הניקוטין?",
+    excerpt: "סנוס טבק ושקיקי ניקוטין: כיצד להפריד בין רשימת רכיבים, הצהרה על טבק ומידע על מקור הניקוטין? מדריך מידע לבני 18 ומעלה.",
+    primaryKeyword: "סנוס טבק",
+    category: "beginner",
+    readingTime: 4,
+    readTime: "4 דקות",
+    publishedAt: "2026-12-22",
+    published: "2026-12-22",
+    modified: "2026-12-22",
+    updated: "22.12.2026",
+    informationalOnly: true,
+    takeaways: ["שם המוצר, רשימת הרכיבים ומקור הניקוטין הם פרטים נפרדים.", "היעדר מידע ברור אינו הוכחה שהמוצר מכיל טבק או שאינו מכיל אותו.", "כאשר הסימון חסר או סותר, יש לברר לגבי הגרסה המסוימת מול היצרן."],
+    sections: [
+      { id: "distinction", title: "סנוס טבק ושקיק ניקוטין: איזו שאלה שואלים?", paragraphs: [
+        "סנוס מסורתי הוא מוצר טבק; שקיקי ניקוטין הם קבוצה שונה, ואין להניח על סמך המילה סנוס בחנות או בשיחה שכל מוצר מכיל טבק. תחילה זהו את השם המדויק ואת סוג המוצר כפי שמופיעים על האריזה, ולאחר מכן חפשו בנפרד את רשימת הרכיבים ואת הצהרות היצרן.",
+        "השאלה אם מוצר מכיל טבק אינה זהה לשאלה מהו מקור הניקוטין שבו. גם אם מופיעה הצהרה על היעדר טבק, היא לבדה אינה מפרטת בהכרח את מקור הניקוטין. אין להסיק ממנה מסקנה נוספת ללא מידע מפורש ואמין על המוצר המסוים."
+      ] },
+      { id: "label", title: "מה מחפשים ברשימת הרכיבים ובהצהרות?", paragraphs: [
+        "קראו את השם, רשימת הרכיבים וכל הסבר הנלווה אליהם באותה אריזה. הבחינו בין הצהרה מפורשת על המוצר לבין תיאור כללי של מותג או סדרה. אם מופיעות כמה שפות, ודאו שהמשמעות ברורה ושהמידע מתייחס לאותה גרסה; תרגום שאינו ברור דורש בירור.",
+        "גם ריכוז הניקוטין הוא נתון נפרד: מספר ללא היחידה והבסיס שלו אינו אומר אם מדובר בכמות לשקיק או בריכוז לגרם. שם מסחרי, צבע האריזה או תמונת מוצר אינם תחליף לקריאת הסימון המלא."
+      ] },
+      { id: "verify", title: "איך מבררים פרט חסר או סותר?", paragraphs: [
+        "רשמו את שם המוצר המדויק ואת פרטי הזיהוי הקריאים על האריזה. ציינו מה כתוב בה ומה נאמר במקור האחר, ושאלו את היצרן או היבואן אם המידע מתייחס לאותה גרסה. בקשו בנפרד הבהרה לגבי רכיבי טבק ולגבי מקור הניקוטין, אם אלה הפרטים הנדרשים.",
+        "אם אין תשובה ברורה, השאירו את הפרט כלא ידוע. רשימת רכיבים או הצהרה כללית אינן מאמתות לבדן את מקוריות האריזה, ואין להסיק מהן שמוצר מסוים תקין או מתאים לשימוש."
+      ] },
+      { id: "limits", title: "אזהרות ומגבלות המידע", paragraphs: [
+        "המידע מיועד לבני 18 ומעלה ואינו מעודד התחלת שימוש. ניקוטין ממכר ואינו מיועד למי שאינו משתמש בו. הרחיקו מוצרי ניקוטין מילדים ומבעלי חיים; במקרה חשיפה או בליעה פנו מיד למרכז הרעלות או לשירותי חירום לפי הנסיבות.",
+        "ל־NIC POUCH עניין מסחרי בקטלוג שקיקי ניקוטין. המקורות המצורפים מסבירים על שקיקי ניקוטין ומוצרי טבק ללא עשן; הם אינם מאמתים רכיבים או מקור ניקוטין של אריזה מסוימת. המידע הכללי נבדק ב־22.12.2026."
+      ] },
+    ],
+    faq: [
+      { question: "האם שם הכולל סנוס מוכיח שיש במוצר טבק?", answer: "לא. יש לזהות את המוצר ולבדוק את הרכיבים והצהרות היצרן של הגרסה המסוימת." },
+      { question: "האם הצהרה על היעדר טבק מפרטת את מקור הניקוטין?", answer: "לא בהכרח. אלה פרטים נפרדים; אם המקור אינו מפורש יש לברר מול היצרן." },
+      { question: "מה עושים אם המידע באריזה ובאתר שונה?", answer: "מתעדים את שני הנוסחים ואת פרטי הגרסה ופונים ליצרן או ליבואן להבהרה, בלי לנחש." },
+    ],
+    sources: ["https://www.cdc.gov/tobacco/nicotine-pouches/index.html", "https://www.cdc.gov/niosh/substance-use/tobacco/index.html"],
+    relatedGuideSlugs: ["snus-tobacco-vs-dip-terminology", "nicotine-pouch-label-translation-check"],
+    relatedLinks: [
+      { label: "סנוס טבק ומונחי Dip ו־Snuff", href: "/blog/snus-tobacco-vs-dip-terminology" },
+      { label: "בדיקת תרגום תווית", href: "/blog/nicotine-pouch-label-translation-check" },
+      { label: "הגדרת סנוס ושקיקי ניקוטין", href: "/snus" },
+      { label: "קטלוג NOIS", href: "/brands/nois" },
+      { label: "קטלוג HQD", href: "/brands/hqd" },
+      { label: "מידע ואזהרות על ניקוטין", href: "/nicotine-information" },
+    ],
+  },
+  {
     slug: "nicotine-pouch-storage-during-travel",
     number: "22",
     title: "אחסון שקיקי ניקוטין בנסיעה: מה לבדוק מראש?",
@@ -151,8 +200,8 @@ export const articles: Guide[] = [
     readTime: "4 דקות",
     publishedAt: "2026-12-17",
     published: "2026-12-17",
-    modified: "2026-12-17",
-    updated: "17.12.2026",
+    modified: "2026-12-22",
+    updated: "22.12.2026",
     informationalOnly: true,
     takeaways: ["Snus ו־Dip הם שמות בהקשר של טבק ללא עשן, אך המינוח עשוי להשתנות בין מקורות.", "צורת האריזה לבדה אינה מזהה את הרכיבים או את סוג המוצר.", "המידע לבני 18 ומעלה; ניקוטין ממכר."],
     sections: [
@@ -181,6 +230,7 @@ export const articles: Guide[] = [
     sources: ["https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/smokeless-fact-sheet", "https://archive.cdc.gov/www_cdc_gov/nchs/nhis/tobacco/tobacco_glossary.htm", "https://www.cdc.gov/tobacco/nicotine-pouches/index.html"],
     relatedGuideSlugs: ["snus-tobacco-loose-vs-portion", "snus-vs-chewing-tobacco", "nicotine-pouch-guide"],
     relatedLinks: [
+      { label: "סנוס טבק: רכיבים ומקור הניקוטין", href: "/blog/snus-tobacco-ingredients-nicotine-source" },
       { label: "מה זה סנוס?", href: "/snus" },
       { label: "קטלוג NOIS", href: "/brands/nois" },
       { label: "קטלוג HQD", href: "/brands/hqd" },
@@ -387,8 +437,8 @@ export const articles: Guide[] = [
     readTime: "4 דקות",
     publishedAt: "2026-12-10",
     published: "2026-12-10",
-    modified: "2026-12-10",
-    updated: "10.12.2026",
+    modified: "2026-12-22",
+    updated: "22.12.2026",
     informationalOnly: true,
     takeaways: ["תרגום חלקי אינו מחליף את כל פרטי האריזה.", "יש לשמור על הקשר בין מספר, יחידה והשדה שאליו הם מתייחסים.", "אם אזהרה או רכיב אינם ברורים, יש לברר מול היצרן ולא לנחש."],
     sections: [
@@ -417,6 +467,7 @@ export const articles: Guide[] = [
     sources: ["https://www.cdc.gov/tobacco/nicotine-pouches/index.html", "https://www.fda.gov/consumers/consumer-updates/properly-store-nicotine-pouches-prevent-accidental-exposure-children-and-pets"],
     relatedGuideSlugs: ["nicotine-label-missing-units", "strength-guide"],
     relatedLinks: [
+      { label: "סנוס טבק: רכיבים ומקור הניקוטין", href: "/blog/snus-tobacco-ingredients-nicotine-source" },
       { label: "מדריך לקריאת תווית", href: "/blog/how-to-read-nicotine-pouch-label" },
       { label: "קטלוג NOIS ופרטי סימון", href: "/brands/nois" },
       { label: "קטלוג HQD ופרטי סימון", href: "/brands/hqd" },
