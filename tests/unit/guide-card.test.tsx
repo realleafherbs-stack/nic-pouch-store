@@ -14,9 +14,9 @@ describe("GuideCard", () => {
   it.each(["featured", "standard", "compact"] as const)(
     "renders the %s variant as one descriptive article link",
     (variant) => {
-      render(<GuideCard guide={articles[1]} variant={variant} />);
+      render(<GuideCard guide={articles.find((guide) => guide.slug === "strength-guide")!} variant={variant} />);
 
-      const link = screen.getByRole("link", { name: /מה אומר מספר המ״ג/ });
+      const link = screen.getByRole("link", { name: /עוצמת שקיקי ניקוטין: מה אומר סימון המ״ג/ });
       expect(link).toHaveAttribute("href", "/blog/strength-guide");
       expect(link.querySelectorAll("a")).toHaveLength(0);
       expect(screen.getByText("02")).toBeVisible();
@@ -25,7 +25,7 @@ describe("GuideCard", () => {
   );
 
   it("uses one product-free editorial image for each guide visual", () => {
-    render(<GuideCard guide={articles[1]} variant="standard" />);
+    render(<GuideCard guide={articles.find((guide) => guide.slug === "strength-guide")!} variant="standard" />);
 
     const visual = screen.getByTestId("guide-visual-strength");
     expect(visual).toBeVisible();
@@ -34,7 +34,7 @@ describe("GuideCard", () => {
   });
 
   it("keeps commercial product packaging out of the choosing guide", () => {
-    render(<GuideCard guide={articles[0]} variant="featured" />);
+    render(<GuideCard guide={articles.find((guide) => guide.slug === "nicotine-pouch-guide")!} variant="featured" />);
 
     const visual = screen.getByTestId("guide-visual-beginner");
     expect(visual.querySelectorAll("img")).toHaveLength(1);

@@ -18,11 +18,13 @@ export function GuideVisual({
   guideSlug,
   number,
   showLabel = true,
+  lazy = false,
 }: {
   category: GuideCategory;
   guideSlug?: string;
   number?: string;
   showLabel?: boolean;
+  lazy?: boolean;
 }) {
   const editorialVisual = guideSlug ? guideEditorialVisuals[guideSlug] : undefined;
 
@@ -33,7 +35,7 @@ export function GuideVisual({
         data-testid={`guide-visual-${category}`}
         aria-hidden="true"
       >
-        <img src={editorialVisual} alt="" className="guide-editorial-image" />
+        <img src={editorialVisual} alt="" className="guide-editorial-image" loading={lazy ? "lazy" : undefined} />
         {showLabel && <b>{number ?? visualLabels[category]}</b>}
       </div>
     );
