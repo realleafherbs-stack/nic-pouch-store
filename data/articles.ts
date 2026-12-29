@@ -46,6 +46,53 @@ export const guideCategoryLabels: Record<GuideCategory, string> = {
 
 export const articles: Guide[] = [
   {
+    slug: "mint-ice-flavor-name-label-check",
+    number: "28",
+    title: "סנוס מנטה ו־Ice: איך קוראים שם טעם משולב?",
+    excerpt: "סנוס מנטה ושמות הכוללים Ice: כיצד לתעד שם טעם משולב ולבדוק רכיבים ויחידות בנפרד. מידע לבני 18 ומעלה; ניקוטין ממכר.",
+    primaryKeyword: "סנוס מנטה",
+    category: "flavors-brands",
+    readingTime: 4,
+    readTime: "4 דקות",
+    publishedAt: "2026-12-29",
+    published: "2026-12-29",
+    modified: "2026-12-29",
+    updated: "29.12.2026",
+    informationalOnly: true,
+    takeaways: ["שם טעם משולב יש לתעד במלואו, בלי להסיק מהמילה Ice לבדה את רכיבי המוצר.", "שם הטעם וסימון כמות הניקוטין הם פרטים נפרדים.", "המידע לבני 18 ומעלה; ניקוטין ממכר ואינו מיועד למי שאינם משתמשים בו."],
+    sections: [
+      { id: "name", title: "סנוס מנטה: מה אומר שם טעם משולב?", paragraphs: [
+        "שמות טעם של שקיקי ניקוטין עשויים לכלול כמה מילים, למשל Mint לצד Ice או שם נוסף. כל מילה היא חלק מהשם שניתן לגרסה; אין להניח ששני שמות דומים מתארים אותה גרסה. המונח סנוס משמש לעיתים גם בחיפוש שקיקי ניקוטין, אך סנוס מסורתי מכיל טבק וסיווג מוצר מסוים דורש בדיקה על האריזה.",
+        "המילה Ice בשם אינה מספקת לבדה רשימת רכיבים או נתון מדיד שאפשר להשוות בין יצרנים. אין להסיק ממנה שמוצר מכיל צמח מסוים, או לקבוע על פיה את הרכבו. אם ההבחנה חשובה, יש לקרוא את רשימת הרכיבים ולבקש הבהרה מהיצרן או מהיבואן."
+      ] },
+      { id: "comparison", title: "איך משווים שם באתר עם האריזה?", paragraphs: [
+        "רשמו את שם המותג ואת שם הגרסה המלא כפי שהם מופיעים בכל מקור, כולל סדר המילים ושפת הסימון. תרגום קצר או תמונה עשויים להשמיט חלק מהשם. אם מופיע פער בין דף מוצר לאריזה, תעדו את הנוסח בכל אחד ואת מועד הבדיקה ובררו את הפער מול המוכר או היצרן.",
+        "אפשר לציין מספר אצווה אם הוא מופיע בבירור, אך אין לפרש מספר לא מסומן כתאריך או כיחידת ניקוטין. הימנעו משיתוף פרטים אישיים בעת פנייה. אין במדריך אימות לאריזה פיזית או הבטחה שמידע בקטלוג מעודכן."
+      ] },
+      { id: "units", title: "רכיבים ויחידות ניקוטין: מידע נפרד מהטעם", paragraphs: [
+        "שם טעם אינו נתון על כמות הניקוטין. בדקו בנפרד את המספר ואת היחידה שעל האריזה: מ״ג לשקיק ומ״ג לגרם אינם אותו נתון. לשם המרה נדרשים משקל שקיק ויחידות מאומתים; כאשר הם חסרים, השאירו את ההשוואה פתוחה.",
+        "קטגוריית המנטה באתר מבוססת על התאמת מונחים לשמות ומידע בקטלוג, ולכן אינה אימות לרכיבי האריזה ואינה רשימה מלאה של השוק. האתר הוא חנות ובעל עניין מסחרי; קישור לקטגוריה או למותג אינו המלצה על מוצר."
+      ] },
+      { id: "limits", title: "אזהרה ומגבלות המידע", paragraphs: [
+        "המידע כללי ולבני 18 ומעלה בלבד. ניקוטין ממכר ואינו מיועד למי שאינם משתמשים בו. אין כאן המלצה להתחיל להשתמש, הוראות שימוש או המלצת מינון. הרחיקו מוצרי ניקוטין מילדים ומבעלי חיים; במקרה של חשיפה או בליעה פנו למרכז הרעלות או לשירותי חירום בהתאם לנסיבות.",
+        "נכתב ב־29.12.2026. מקור המידע הכללי על שקיקי ניקוטין אינו מאמת שמות טעם או נתוני מוצר מסוים. פרטים חסרים יש לברר על האריזה ומול היצרן או היבואן."
+      ] }
+    ],
+    faq: [
+      { question: "האם Ice בשם מעיד על רכיב מסוים?", answer: "לא ניתן להסיק רכיב מסוים מהמילה לבדה; יש לבדוק את רשימת הרכיבים ולברר מידע חסר." },
+      { question: "האם שמות מנטה דומים מוכיחים שהמוצרים זהים?", answer: "לא. יש להשוות את שם הגרסה המלא ופרטי האריזה ולברר פערים מול הגורם הרלוונטי." },
+      { question: "האם שם הטעם מציין כמות ניקוטין?", answer: "לא. המספר והיחידה מופיעים בנפרד ויש לבדוק אותם על האריזה." }
+    ],
+    sources: ["CDC, Nicotine Pouches — https://www.cdc.gov/tobacco/nicotine-pouches/index.html (מידע כללי בלבד)."],
+    relatedGuideSlugs: ["mint-spearmint-peppermint-label-terms", "nicotine-pouch-label-translation-check"],
+    relatedLinks: [
+      { label: "קטגוריית מנטה", href: "/flavors/mint" },
+      { label: "מותג NOIS", href: "/brands/nois" },
+      { label: "סימון ניקוטין ויחידות", href: "/blog/strength-guide" },
+      { label: "מידע על סנוס", href: "/snus" }
+    ]
+  },
+  {
     slug: "snus-price-total-cost-comparison",
     number: "27",
     title: "סנוס מחיר: איך משווים עלות כוללת ותנאי הזמנה?",
@@ -504,8 +551,8 @@ export const articles: Guide[] = [
     readTime: "4 דקות",
     publishedAt: "2026-12-15",
     published: "2026-12-15",
-    modified: "2026-12-15",
-    updated: "15.12.2026",
+    modified: "2026-12-29",
+    updated: "29.12.2026",
     informationalOnly: true,
     takeaways: ["Mint הוא שם כללי למנטה; Spearmint ו־Peppermint הם שמות נפרדים.", "שם הטעם אינו רשימת רכיבים או מדד לכמות הניקוטין.", "המידע לבני 18 ומעלה; ניקוטין ממכר."],
     sections: [
@@ -532,7 +579,7 @@ export const articles: Guide[] = [
       { question: "האם שם הטעם מציין כמות ניקוטין?", answer: "לא. יש לבדוק את סימון הניקוטין ואת היחידה בנפרד." },
     ],
     sources: ["https://dictionary.cambridge.org/dictionary/english/spearmint", "https://dictionary.cambridge.org/dictionary/english/peppermint", "https://www.cdc.gov/tobacco/nicotine-pouches/index.html"],
-    relatedGuideSlugs: ["berry-flavor-label-terms", "nicotine-pouch-brand-manufacturer-importer"],
+    relatedGuideSlugs: ["mint-ice-flavor-name-label-check", "berry-flavor-label-terms", "nicotine-pouch-brand-manufacturer-importer"],
     relatedLinks: [
       { label: "קטגוריית מנטה", href: "/flavors/mint" },
       { label: "קטלוג NOIS", href: "/brands/nois" },
